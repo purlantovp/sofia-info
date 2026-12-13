@@ -1,0 +1,32 @@
+main { max-width: 1600px; margin: auto; padding: 28px 4vw; }
+header, .timeline-heading, .controls, .stat, .range-labels { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+header { margin-bottom: 24px; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(26px, 3vw, 40px); letter-spacing: -0.04em; }
+h2 { font-size: 24px; margin: 8px 0 16px; }
+.eyebrow { color: #70e0c2; font-size: 11px; letter-spacing: .16em; font-weight: 700; }
+.badge { border: 1px solid #806c3b; color: #f0d384; border-radius: 20px; padding: 8px 12px; font-size: 11px; white-space: nowrap; }
+.workspace { display: grid; grid-template-columns: minmax(0, 1fr) 300px; min-height: 540px; border: 1px solid #263d4c; border-radius: 12px; overflow: hidden; }
+.map { min-height: 540px; }
+aside, .timeline { background: #142532; padding: 26px; }
+aside p:not(.eyebrow) { color: #a9bac5; line-height: 1.6; font-size: 14px; }
+label { display: block; color: #c6d3db; font-size: 13px; margin: 22px 0 8px; }
+select, button { background: #213b49; color: #eaf5f4; border: 1px solid #3d5c69; border-radius: 6px; padding: 10px 12px; font: inherit; }
+aside select { width: 100%; }
+button { cursor: pointer; background: #70e0c2; color: #102331; font-weight: 700; min-width: 80px; }
+button:disabled { opacity: .5; cursor: default; }
+.stat { border-top: 1px solid #304451; padding: 18px 0; margin-top: 16px; font-size: 13px; color: #a9bac5; }
+.stat strong { font-size: 18px; color: #f3fbfa; }
+aside .hint { margin-top: 28px; }
+aside .error { color: #ff9f91 !important; margin-top: 20px; }
+.timeline { margin-top: 18px; border: 1px solid #263d4c; border-radius: 12px; }
+.timeline-heading strong { display: block; margin-top: 8px; }
+.controls label { margin: 0; }
+input[type=range] { width: 100%; margin: 25px 0 10px; accent-color: #70e0c2; }
+.range-labels { font-size: 12px; color: #a9bac5; }
+@media (max-width: 760px) {
+  header { align-items: flex-start; flex-direction: column; }
+  .workspace { grid-template-columns: 1fr; }
+  .map { min-height: 400px; }
+  .timeline-heading { align-items: flex-start; flex-direction: column; }
+}
